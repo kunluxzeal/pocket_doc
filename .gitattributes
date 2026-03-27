@@ -1,0 +1,2 @@
+symptom_checker_index/*.pkl filter=lfs diff=lfs merge=lfs -text
+symptom_checker_index/*.faiss filter=lfs diff=lfs merge=lfs -text
